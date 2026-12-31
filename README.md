@@ -4,9 +4,9 @@ I like turning messy data into something that actually makes sense.
 
 Currently building my way through Data Analytics & Machine Learning - one dataset, dashboard, model, and questionable debugging session at a time. ☕💻
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-amlan.dev-111827?style=flat-square&logo=vercel&logoColor=white)](https://amlan-portfolio-mochii.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Amlan%20Sarkar-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amlansarkar-)
-[![Email](https://img.shields.io/badge/Email-amlan.sarkar404%40gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white)](mailto:amlan.sarkar404@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0284c7?style=flat-square&logo=vercel&logoColor=white)](https://amlan-portfolio-mochii.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=flat-square)](https://www.linkedin.com/in/amlansarkar-)
+[![Email](https://img.shields.io/badge/Email-e11d48?style=flat-square&logo=gmail&logoColor=white)](mailto:amlan.sarkar404@gmail.com)
 
 ## 🚀 Things I've Built
 
