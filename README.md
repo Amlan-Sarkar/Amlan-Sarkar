@@ -10,9 +10,9 @@ Currently building my way through Data Analytics & Machine Learning - one datase
 
 ## 🚀 Things I've Built
 
-- 🛒 **[BigMart Sales Intelligence]** - Retail sales forecasting with 5-fold GroupKFold, `95.91%` store roll-up accuracy & SHAP · [Live App](https://bigmart-sales-intelligence-amlan-sarkar.streamlit.app/)
-- 📈 **[Stock Market Prediction]** - Equity forecasting comparing 6 models vs Naive Persistence (`99.02%` CV acc · `+11.00%` Sharpe `1.08`) · [Live App](https://stock-market-prediction-amlan-sarkar.streamlit.app/)
-- 📦 **[Droply - Cross-Platform Media Engine]** - Local-first Windows & Android downloader across 1,000+ sites with zero ads or tracking · [Release v1.4.7](https://github.com/Amlan-Sarkar/Droply/releases)
+- 🛒 **BigMart Sales Intelligence** - Retail sales forecasting with 5-fold GroupKFold, `95.91%` store roll-up accuracy & SHAP · [Live App](https://bigmart-sales-intelligence-amlan-sarkar.streamlit.app/)
+- 📈 **Stock Market Prediction** - Equity forecasting comparing 6 models vs Naive Persistence (`99.02%` CV acc · `+11.00%` Sharpe `1.08`) · [Live App](https://stock-market-prediction-amlan-sarkar.streamlit.app/)
+- 📦 **Droply - Cross-Platform Media Engine** - Local-first Windows & Android downloader across 1,000+ sites with zero ads or tracking · [Release v1.4.7](https://github.com/Amlan-Sarkar/Droply/releases)
 
 ## 🌱 Currently Cooking
 
