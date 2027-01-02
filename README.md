@@ -18,7 +18,7 @@ Currently building my way through Data Analytics & Machine Learning - one datase
 
 Working on a few new ideas:
 
-- Mimir · Refind · Anihelp · and some random 💡™ 🗿
+- Mimir ·- Refind · Anihelp · and some random 💡™ 🗿
 
 ## ⚡ A Little About Me
 
